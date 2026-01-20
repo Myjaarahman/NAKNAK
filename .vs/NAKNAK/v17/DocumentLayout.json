@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kyuu88\\Downloads\\NAKNAK\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E31FB8B3-DB38-4467-BED9-B513AA1C1193}|NAKNAK\\NAKNAK.csproj|c:\\users\\kyuu88\\downloads\\naknak\\naknak\\homepage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E31FB8B3-DB38-4467-BED9-B513AA1C1193}|NAKNAK\\NAKNAK.csproj|solutionrelative:naknak\\homepage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E31FB8B3-DB38-4467-BED9-B513AA1C1193}|NAKNAK\\NAKNAK.csproj|C:\\Users\\kyuu88\\Downloads\\NAKNAK\\NAKNAK\\Admin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E31FB8B3-DB38-4467-BED9-B513AA1C1193}|NAKNAK\\NAKNAK.csproj|solutionrelative:NAKNAK\\Admin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E31FB8B3-DB38-4467-BED9-B513AA1C1193}|NAKNAK\\NAKNAK.csproj|C:\\Users\\kyuu88\\Downloads\\NAKNAK\\NAKNAK\\FormNaknak.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E31FB8B3-DB38-4467-BED9-B513AA1C1193}|NAKNAK\\NAKNAK.csproj|solutionrelative:NAKNAK\\FormNaknak.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Admin.aspx",
+              "DocumentMoniker": "C:\\Users\\kyuu88\\Downloads\\NAKNAK\\NAKNAK\\Admin.aspx",
+              "RelativeDocumentMoniker": "NAKNAK\\Admin.aspx",
+              "ToolTip": "C:\\Users\\kyuu88\\Downloads\\NAKNAK\\NAKNAK\\Admin.aspx",
+              "RelativeToolTip": "NAKNAK\\Admin.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-31T14:00:12.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Homepage.aspx",
+              "DocumentMoniker": "C:\\Users\\kyuu88\\Downloads\\NAKNAK\\NAKNAK\\Homepage.aspx",
+              "RelativeDocumentMoniker": "NAKNAK\\Homepage.aspx",
+              "ToolTip": "C:\\Users\\kyuu88\\Downloads\\NAKNAK\\NAKNAK\\Homepage.aspx",
+              "RelativeToolTip": "NAKNAK\\Homepage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-31T10:49:52.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormNaknak.aspx",
+              "DocumentMoniker": "C:\\Users\\kyuu88\\Downloads\\NAKNAK\\NAKNAK\\FormNaknak.aspx",
+              "RelativeDocumentMoniker": "NAKNAK\\FormNaknak.aspx",
+              "ToolTip": "C:\\Users\\kyuu88\\Downloads\\NAKNAK\\NAKNAK\\FormNaknak.aspx",
+              "RelativeToolTip": "NAKNAK\\FormNaknak.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-31T04:12:58.895Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

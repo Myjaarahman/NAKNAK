@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Unikl\\Sem 4\\Web\\Project\\NAKNAK\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E31FB8B3-DB38-4467-BED9-B513AA1C1193}|NAKNAK\\NAKNAK.csproj|c:\\unikl\\sem 4\\web\\project\\naknak\\naknak\\homepage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E31FB8B3-DB38-4467-BED9-B513AA1C1193}|NAKNAK\\NAKNAK.csproj|solutionrelative:naknak\\homepage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E31FB8B3-DB38-4467-BED9-B513AA1C1193}|NAKNAK\\NAKNAK.csproj|C:\\Unikl\\Sem 4\\Web\\Project\\NAKNAK\\naknak\\formnaknak.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E31FB8B3-DB38-4467-BED9-B513AA1C1193}|NAKNAK\\NAKNAK.csproj|solutionrelative:naknak\\formnaknak.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormNaknak.aspx",
+              "DocumentMoniker": "C:\\Unikl\\Sem 4\\Web\\Project\\NAKNAK\\NAKNAK\\FormNaknak.aspx",
+              "RelativeDocumentMoniker": "NAKNAK\\FormNaknak.aspx",
+              "ToolTip": "C:\\Unikl\\Sem 4\\Web\\Project\\NAKNAK\\NAKNAK\\FormNaknak.aspx",
+              "RelativeToolTip": "NAKNAK\\FormNaknak.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-31T04:12:58.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Homepage.aspx",
+              "DocumentMoniker": "C:\\Unikl\\Sem 4\\Web\\Project\\NAKNAK\\NAKNAK\\Homepage.aspx",
+              "RelativeDocumentMoniker": "NAKNAK\\Homepage.aspx",
+              "ToolTip": "C:\\Unikl\\Sem 4\\Web\\Project\\NAKNAK\\NAKNAK\\Homepage.aspx",
+              "RelativeToolTip": "NAKNAK\\Homepage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-31T10:49:52.798Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{007a3a6b-b5b2-454d-a2bd-cf929f989be2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
